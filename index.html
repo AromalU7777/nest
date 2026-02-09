@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aromal U | CS Engineer & Developer</title>
+    <meta name="description"
+        content="Personal Portfolio of a Creative Developer aimed at building modern web experiences.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">Port<span>folio.</span></a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </div>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="subtitle">Hello, I'm</span>
+                <h1 class="title">Aromal <span class="highlight">U</span></h1>
+                <h2 class="dynamic-text">I build <span class="typing-text"></span></h2>
+                <p class="description">
+                    A Computer Science Engineering student exploring Flutter, AI/ML, and DevOps to build scalable,
+                    impactful solutions.
+                </p>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn btn-primary">View Work</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="img-wrapper">
+                    <img src="assets/profile.jpg" alt="Aromal U Profile" class="profile-img">
+                </div>
+            </div>
+        </div>
+        <a href="#about" class="scroll-down">
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section-padding">
+        <div class="container">
+            <h2 class="section-title">About <span data-text="Me">Me</span></h2>
+            <div class="about-content">
+                <div class="about-img">
+                    <div class="img-box">
+                        <img src="assets/profile.jpg" alt="Aromal U" style="width:100%; height:100%; object-fit:cover;">
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3>Computer Science Engineering Student</h3>
+                    <p>
+                        I’m a Computer Science Engineering student who’s trying to build a solid future, not just get a
+                        degree. I’m curious by nature, especially about tech that actually does something—Flutter, AI,
+                        ML, DevOps—things that create impact. Some of it feels tough (AI especially), but I don’t quit
+                        just because it’s hard. I push through.
+                    </p>
+                    <div class="skills">
+                        <div class="skill-tag">Flutter</div>
+                        <div class="skill-tag">AI / ML</div>
+                        <div class="skill-tag">DevOps</div>
+                        <div class="skill-tag">Python</div>
+                        <div class="skill-tag">Web Development</div>
+                        <div class="skill-tag">Problem Solving</div>
+                    </div>
+                    <a href="assets/Aromal_CV.pdf" download class="btn btn-primary">Download CV</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section-padding">
+        <div class="container">
+            <h2 class="section-title">My <span data-text="Portfolio">Portfolio</span></h2>
+            <div class="projects-grid">
+                <!-- Project Card 1 -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <div class="img-placeholder color-1"></div>
+                    </div>
+                    <div class="project-info">
+                        <span class="category">Web Design</span>
+                        <h3>E-Commerce Platform</h3>
+                        <p>A fully functional online store with cart and checkout.</p>
+                        <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+
+                <!-- Project Card 2 -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <div class="img-placeholder color-2"></div>
+                    </div>
+                    <div class="project-info">
+                        <span class="category">Web App</span>
+                        <h3>Task Management App</h3>
+                        <p>Productivity tool to manage daily tasks efficiently.</p>
+                        <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+
+                <!-- Project Card 3 -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <div class="img-placeholder color-3"></div>
+                    </div>
+                    <div class="project-info">
+                        <span class="category">UI/UX</span>
+                        <h3>Dashboard Interface</h3>
+                        <p>Analytic dashboard with interactive charts and data.</p>
+                        <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding">
+        <div class="container">
+            <h2 class="section-title">Contact <span data-text="Me">Me</span></h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+91 9061460175</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>aromaluunnikrishnan@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Address</h4>
+                            <p>Thacheritharyil puthiyavila pattolimarket P.O kayankulam</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Aromal U. All Rights Reserved.</p>
+            <div class="social-links footer-socials">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
